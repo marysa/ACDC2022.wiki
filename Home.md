@@ -1,14 +1,26 @@
 Welcome to the ACDC2022 wiki!
 
+There are folders here for both Python and Julia. 
+
+
+***
+
+
 * Python
 
-To create a python environment with at least some of the packages that will be helpful to do some analysis, use the environment.yml file here. 
+To create a python environment with at least some of the packages that will be helpful to do some analysis, use the environment.yml file in the python folder of the github repo. If you're using a linux machine, try using the linux_environment.yml file instead.  
 
-If you don't have python running locally on your computer, try using anaconda to manage your python environments. 
+If you don't have python running locally on your computer, try using anaconda to install and manage your python environments. You're welcome to use pip/anything else too, I'm just most familiar with anaconda so will be of limited help in sorting out environment issues with anything else!
 
 1. download anaconda: https://www.anaconda.com/products/distribution
 2. follow instructions from anaconda on how to clone and environment from a .yml file: https://conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html#cloning-an-environment
 3. From the Anaconda Navigator, you'll have the option to download some additional software. I suggest downloading JupyterLab, JupyterNotebook, PyCharm, and Spyder before the summer school. 
+
+4. Open the ACDC2022_ERA5.ipynb file in a JupterLab (or JupyterNotebook) session using the acdc2022 environment. 
+5. Hopefully, the file will read in the .nc file also in this repo and make a plot. For the summer school, we'll have more data on a hard drive. 
+
+
+*** 
 
 
 * Julia 
