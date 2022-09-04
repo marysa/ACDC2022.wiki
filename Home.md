@@ -14,7 +14,7 @@ If you don't have python running locally on your computer, try using anaconda to
 
 If you are having problems with dependencies of the packages, remove: 
   - esmf=8.2.0
-  - esmpy=8.2.0
+  - esmpy=8.2.0  
 from the environment.yml file and try again. You don't really need those; they're good for regridding but you really don't need them otherwise. 
 
 1. download anaconda: https://www.anaconda.com/products/distribution
